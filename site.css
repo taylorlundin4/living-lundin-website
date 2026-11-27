@@ -101,6 +101,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-family:var(--serif);font-size:1.4rem;line-height:.8}
 details[open] summary::after{content:"–"}
 details p,details ul{margin-top:12px;color:var(--muted);max-width:62ch}
+details a{color:var(--brown);text-underline-offset:3px}
 details ul{padding-left:18px}
 
 /* journal */
