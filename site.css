@@ -256,6 +256,7 @@ nav .navlinks{margin-left:auto;margin-right:10px}
 
 /* about page: longer bio beside a photo that stays in view */
 .about-long{align-items:start}
+.about-long img.portrait{aspect-ratio:3/4}
 .about-long .prose{max-width:64ch}
 @media (min-width:901px){
   .about-long .portrait{position:sticky;top:24px}
