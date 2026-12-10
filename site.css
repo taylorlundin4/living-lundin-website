@@ -170,10 +170,10 @@ nav .navlinks{margin-left:auto;margin-right:10px}
 .offer-body .eyebrow{margin-top:6px}
 .includes{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px;color:var(--ink);font-size:.95rem}
 .includes li{padding-left:22px;position:relative}
-.rates{list-style:none;margin:0 0 6px;padding:0;width:100%;max-width:420px;display:grid}
+.rates{list-style:none;margin:0 0 10px;padding:0;width:100%;max-width:420px;display:grid}
 .rates li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem;color:var(--ink)}
 .rates li:first-child{border-top:1px solid var(--line)}
-.rates li span:last-child{font-weight:600;color:var(--brown);white-space:nowrap}
+.rates li span:last-child{white-space:nowrap}
 .svc .rate-note{font-size:.85rem;color:var(--brown-2);margin-top:-8px}
 .includes li::before{content:"";position:absolute;left:0;top:.72em;width:12px;height:1px;background:var(--brown-2)}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
