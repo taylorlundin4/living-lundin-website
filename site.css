@@ -170,6 +170,7 @@ nav .navlinks{margin-left:auto;margin-right:10px}
 .offer-body .eyebrow{margin-top:6px}
 .includes{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px;color:var(--ink);font-size:.95rem}
 .includes li{padding-left:22px;position:relative}
+.offer-body p a{color:var(--brown);text-underline-offset:3px}
 .rates{list-style:none;margin:0 0 10px;padding:0;width:100%;max-width:420px;display:grid}
 .rates li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem;color:var(--ink)}
 .rates li:first-child{border-top:1px solid var(--line)}
