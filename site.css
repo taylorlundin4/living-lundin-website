@@ -162,6 +162,10 @@ nav .navlinks{margin-left:auto;margin-right:10px}
 /* services page */
 .offer-list{display:grid;gap:28px}
 .offer-list .head{margin-bottom:16px}
+.area-map{margin:0;border:1px solid var(--line);background:#F2EEE8;overflow:hidden}
+.area-map img{display:block;width:100%;height:auto}
+.offer-list .area-map{margin-bottom:12px}
+details .area-map{margin-top:16px;max-width:640px}
 .offer{scroll-margin-top:24px;display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border:1px solid var(--line)}
 .offer img{display:block;width:100%;height:100%;min-height:360px;max-width:100%;object-fit:cover}
 .offer.flip img{order:2}
