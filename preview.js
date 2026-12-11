@@ -29,11 +29,16 @@
   // freshly opened link starts at the top of the home page.
   if (saved && (!saved.t || Date.now() - saved.t > 20 * 60 * 1000)) saved = null;
 
-  // A page opened by clicking a link starts at the top, like it would on the
-  // live site. The preview frame otherwise keeps the previous page's scroll.
+  // A page opened by clicking a link starts at the top (or at the linked
+  // section), like it would on the live site. The preview frame otherwise keeps the previous page's scroll.
   if (cameFromLink) {
     try { history.scrollRestoration = 'manual'; } catch (e) {}
-    var toTop = function () { window.scrollTo(0, 0); };
+    // Links to a section (services.html#virtual) land on that section.
+    var toTop = function () {
+      var target = location.hash && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+      else window.scrollTo(0, 0);
+    };
     toTop();
     window.addEventListener('load', function () {
       toTop();
