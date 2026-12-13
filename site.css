@@ -296,3 +296,5 @@ details .area-map{margin-top:16px;max-width:640px}
 .page-text .btn{justify-self:start;margin-top:12px}
 .footer-links{display:block;margin-top:6px}
 .footer-links a{color:var(--brown);text-underline-offset:3px}
+.page-text > .booking-embed{max-width:900px;margin:32px auto 0;display:block;background:var(--surface);border:1px solid var(--line)}
+.booking-embed iframe{display:block;width:100%;min-height:800px;border:0}
