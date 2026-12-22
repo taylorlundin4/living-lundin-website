@@ -76,6 +76,7 @@ section{padding-block:80px;border-top:1px solid var(--line)}
 .svc .price{font-family:var(--serif);font-size:1.35rem;color:var(--brown-2);font-style:italic}
 .svc p{color:var(--muted);font-size:.97rem}
 .svc .textlink{margin-top:auto;padding-top:10px}
+.svc .svc-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 24px}
 
 /* notes */
 .note{margin-top:22px;color:var(--muted);font-size:.95rem}
